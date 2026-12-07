@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_2336510_produc_0.customer" name="x_2336510_produc_0.customer">0fed1f34c3091b108d5ffa0ed4013198</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 02:31:17</sys_created_on>
+        <sys_id>47ed1f34c3091b108d5ffa0ed401319b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>0fed1f34c3091b108d5ffa0ed4013198</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_update_name>sys_embedded_help_role_47ed1f34c3091b108d5ffa0ed401319b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 02:31:17</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
