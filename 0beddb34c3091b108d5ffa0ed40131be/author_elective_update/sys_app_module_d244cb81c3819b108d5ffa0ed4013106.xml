@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Product Evaluation">18b9e28dc38d5b108d5ffa0ed401311f</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <karuna_route/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Send Reward</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_2336510_produc_0_evaluation</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_2336510_produc_0.customer</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 19:18:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d244cb81c3819b108d5ffa0ed4013106</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Send Reward</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_update_name>sys_app_module_d244cb81c3819b108d5ffa0ed4013106</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 19:18:32</sys_updated_on>
+        <timeline_page/>
+        <title>Send Reward</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</application>
+        <file_path/>
+        <instance_id>275f73a33b749bd4c55a348aa4e45aab</instance_id>
+        <instance_name>dev504205</instance_name>
+        <name>sys_app_module_d244cb81c3819b108d5ffa0ed4013106</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Product Evaluation">18b9e28dc38d5b108d5ffa0ed401311f</application><assessment/><device_type/><filter/><hint/><homepage/><image/><karuna_route/><link_type>LIST</link_type><map_page/><mobile_title>Send Reward</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_2336510_produc_0_evaluation</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>x_2336510_produc_0.customer</roles><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-07 19:18:32</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d244cb81c3819b108d5ffa0ed4013106</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Send Reward</sys_name><sys_overrides/><sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package><sys_policy/><sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope><sys_update_name>sys_app_module_d244cb81c3819b108d5ffa0ed4013106</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-07 19:18:32</sys_updated_on><timeline_page/><title>Send Reward</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>1445911100</payload_hash>
+        <record_name>Send Reward</record_name>
+        <reverted_from/>
+        <source>4fed1f34c3091b108d5ffa0ed4013188</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 19:18:32</sys_created_on>
+        <sys_id>3974cf81c3819b108d5ffa0ed40131c1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a251f183ce0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 19:18:32</sys_updated_on>
+        <type>Module</type>
+        <update_guid>f574cf817c819b10e5f74aef9c908bc0</update_guid>
+        <update_guid_history>f574cf817c819b10e5f74aef9c908bc0:1445911100</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Send Reward">e2d50b45c3819b108d5ffa0ed401317f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 19:24:35</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>0dc2d61025ae4d2faa1a6b52a6a186c9</sys_id>
+        <sys_metadata>d244cb81c3819b108d5ffa0ed4013106</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Send Reward</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_scope_delete display_value="">8ec223577be843969248629913591ce4</sys_scope_delete>
+        <sys_update_name>sys_app_module_d244cb81c3819b108d5ffa0ed4013106</sys_update_name>
+        <sys_update_version display_value="sys_app_module_d244cb81c3819b108d5ffa0ed4013106">3974cf81c3819b108d5ffa0ed40131c1</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 19:24:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

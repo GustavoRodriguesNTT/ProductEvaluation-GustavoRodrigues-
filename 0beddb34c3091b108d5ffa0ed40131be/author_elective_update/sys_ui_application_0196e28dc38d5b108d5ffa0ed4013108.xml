@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application">
+    <sys_ui_application action="DELETE">
+        <active>true</active>
+        <hint/>
+        <name>Product Evaluation</name>
+        <order/>
+        <roles>x_2336510_produc_0.customer,x_2336510_produc_0.customer care</roles>
+        <sys_class_name>sys_ui_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 17:09:14</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0196e28dc38d5b108d5ffa0ed4013108</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Product Evaluation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_update_name>sys_ui_application_0196e28dc38d5b108d5ffa0ed4013108</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 17:15:07</sys_updated_on>
+    </sys_ui_application>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</application>
+        <file_path/>
+        <instance_id>275f73a33b749bd4c55a348aa4e45aab</instance_id>
+        <instance_name>dev504205</instance_name>
+        <name>sys_ui_application_0196e28dc38d5b108d5ffa0ed4013108</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application"><sys_ui_application action="INSERT_OR_UPDATE"><active>true</active><hint/><name>Product Evaluation</name><order/><roles>x_2336510_produc_0.customer,x_2336510_produc_0.customer care</roles><sys_class_name>sys_ui_application</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-07 17:09:14</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>0196e28dc38d5b108d5ffa0ed4013108</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Product Evaluation</sys_name><sys_overrides/><sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package><sys_policy/><sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope><sys_update_name>sys_ui_application_0196e28dc38d5b108d5ffa0ed4013108</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-07 17:15:07</sys_updated_on></sys_ui_application></record_update>]]></payload>
+        <payload_hash>2066116899</payload_hash>
+        <record_name>Product Evaluation</record_name>
+        <reverted_from/>
+        <source>4fed1f34c3091b108d5ffa0ed4013188</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 17:15:07</sys_created_on>
+        <sys_id>79382641c3cd5b108d5ffa0ed4013123</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2518086b50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 17:15:07</sys_updated_on>
+        <type>Application Menu</type>
+        <update_guid>79382641e5cd5b10cef68f3690852522</update_guid>
+        <update_guid_history>79382641e5cd5b10cef68f3690852522:2066116899,ffd6e20d7e8d5b10131c6144fa546203:-1496103309</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 17:21:01</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_application">sys_ui_application</sys_db_object>
+        <sys_id>0dacc9d475774e5685e428d206c739e1</sys_id>
+        <sys_metadata>0196e28dc38d5b108d5ffa0ed4013108</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Product Evaluation</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_scope_delete display_value="">8ec223577be843969248629913591ce4</sys_scope_delete>
+        <sys_update_name>sys_ui_application_0196e28dc38d5b108d5ffa0ed4013108</sys_update_name>
+        <sys_update_version display_value="sys_ui_application_0196e28dc38d5b108d5ffa0ed4013108">79382641c3cd5b108d5ffa0ed4013123</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 17:21:01</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

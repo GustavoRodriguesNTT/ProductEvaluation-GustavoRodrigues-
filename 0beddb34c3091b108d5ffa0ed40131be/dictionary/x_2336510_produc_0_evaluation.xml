@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e6e1a33cc3091b108d5ffa0ed40131a0" extends="task" label="Evaluation" max_length="40" name="x_2336510_produc_0_evaluation" type="collection">
+        <element label="Reproval Reason" max_length="5000" name="reproval_reason" type="string"/>
+        <element label="Evaluation Complete" max_length="40" name="evaluation_complete" type="boolean"/>
+        <element label="Product" max_length="32" name="product" reference="x_2336510_produc_0_product" type="reference"/>
+        <element choice="1" label="Rate" max_length="40" name="rate" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Good" sequence="300" value="good"/>
+                <element inactive_on_update="false" label="Great" sequence="100" value="great"/>
+                <element inactive_on_update="false" label="Neither" sequence="400" value="neither"/>
+                <element inactive_on_update="false" label="Bad" sequence="500" value="bad"/>
+                <element inactive_on_update="false" label="Very Good" sequence="200" value="very_good"/>
+                <element inactive_on_update="false" label="Very Bad" sequence="600" value="very_bad"/>
+            </choice>
+        </element>
+        <element choice="1" label="Reward" max_length="40" name="reward" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Credit Card Points" sequence="200" value="credit_card_points"/>
+                <element inactive_on_update="false" label="Gift Card" sequence="100" value="gift_card"/>
+            </choice>
+        </element>
+    </element>
+</database>
