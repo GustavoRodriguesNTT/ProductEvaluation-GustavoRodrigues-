@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Shows the Evaluation complete? field only after the record is saved with Status = Send Reward (or Completed) and the Reward field filled (Story 10).</description>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Show Evaluation Complete Field</name>
+        <order/>
+        <script><![CDATA[function onLoad() {
+    // State values in this instance: Send Reward = -5, Completed = 3
+    var selectedReward = g_form.getValue("reward");
+    var selectedState = g_form.getValue("state");
+
+    if (selectedReward != "" && (selectedState == "-5" || selectedState == "3")) {
+        g_form.setDisplay("evaluation_complete", true);
+    } else {
+        g_form.setDisplay("evaluation_complete", false);
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 16:41:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>807cb502c34913508d5ffa0ed4013168</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Show Evaluation Complete Field</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_update_name>sys_script_client_807cb502c34913508d5ffa0ed4013168</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-13 21:26:54</sys_updated_on>
+        <table>x_2336510_produc_0_evaluation</table>
+        <type>onLoad</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysevent_email_action">
+    <sysevent_email_action action="INSERT_OR_UPDATE">
+        <action_insert>false</action_insert>
+        <action_update>false</action_update>
+        <active>true</active>
+        <advanced_condition/>
+        <affected_field_on_event/>
+        <category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+        <collection>x_2336510_produc_0_evaluation</collection>
+        <condition/>
+        <content_type>text/html</content_type>
+        <default_digest>false</default_digest>
+        <default_interval/>
+        <description/>
+        <digest_from/>
+        <digest_html/>
+        <digest_reply_to/>
+        <digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+        <digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+        <digest_subject/>
+        <digest_template/>
+        <digest_text/>
+        <digest_type>single</digest_type>
+        <digestable>false</digestable>
+        <enable_dynamic_translation>false</enable_dynamic_translation>
+        <event_name>activate.life.cycle.migration</event_name>
+        <event_parm_1>false</event_parm_1>
+        <event_parm_2>false</event_parm_2>
+        <exclude_delegates>false</exclude_delegates>
+        <force_delivery>false</force_delivery>
+        <from/>
+        <generation_type>triggered</generation_type>
+        <importance/>
+        <include_attachments>false</include_attachments>
+        <item>event.parm1</item>
+        <item_table/>
+        <mandatory>false</mandatory>
+        <message/>
+        <message_html><![CDATA[<div style="margin: 0; padding: 24px; background: #f3f5f8; font-family: Arial,Helvetica,sans-serif; color: #263445;">
+<table style="max-width: 640px; margin: 0 auto; background: #ffffff; border: 1px solid #dfe5ec; border-radius: 8px; overflow: hidden;" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="padding: 24px 28px; background: #b4232c; color: #ffffff;">
+<div style="font-size: 12px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase;">Product evaluation</div>
+<div style="margin-top: 7px; font-size: 24px; font-weight: bold;">Evaluation rejected</div>
+<div style="margin-top: 8px; font-size: 14px;">Reference: <strong>${number}</strong></div>
+</td>
+</tr>
+<tr>
+<td style="padding: 28px;">
+<p style="margin: 0 0 16px; font-size: 16px; line-height: 1.5;">Hello,</p>
+<p style="margin: 0 0 22px; font-size: 15px; line-height: 1.6; color: #465467;">Your product evaluation has been reviewed and was rejected. The details are below.</p>
+<table style="border: 1px solid #dfe5ec; border-radius: 6px; border-collapse: separate; border-spacing: 0; font-size: 14px;" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="width: 38%; padding: 13px 15px; border-bottom: 1px solid #dfe5ec; background: #f8fafc; color: #64748b;">Evaluation number</td>
+<td style="padding: 13px 15px; border-bottom: 1px solid #dfe5ec; font-weight: bold;">${number}</td>
+</tr>
+<tr>
+<td style="padding: 13px 15px; border-bottom: 1px solid #dfe5ec; background: #f8fafc; color: #64748b;">Product</td>
+<td style="padding: 13px 15px; border-bottom: 1px solid #dfe5ec; font-weight: bold;">${product.name} - ${brand.name}</td>
+</tr>
+<tr>
+<td style="padding: 13px 15px; background: #f8fafc; color: #64748b;">Status</td>
+<td style="padding: 13px 15px; font-weight: bold; color: #b4232c;">Rejected</td>
+</tr>
+</tbody>
+</table>
+<div style="margin-top: 22px; padding: 16px 18px; border-left: 4px solid #b4232c; background: #fff3f3; border-radius: 4px;">
+<div style="margin-bottom: 8px; font-size: 13px; font-weight: bold; color: #a51d26;">REJECTION REASON</div>
+<div style="font-size: 14px; line-height: 1.6; color: #465467;">${reproval.reason}</div>
+</div>
+<p style="margin: 22px 0 0; font-size: 14px; line-height: 1.6; color: #465467;">If you have questions or need clarification, please contact the appropriate support team.</p>
+</td>
+</tr>
+<tr>
+<td style="padding: 15px 20px; border-top: 1px solid #dfe5ec; background: #f8fafc; text-align: center; font-size: 12px; line-height: 1.5; color: #7b8794;">This is an automated notification. Please do not reply directly to this email.</td>
+</tr>
+</tbody>
+</table>
+</div>]]></message_html>
+        <message_list/>
+        <message_text/>
+        <name>Reproved Evaluation</name>
+        <omit_watermark>false</omit_watermark>
+        <order>100</order>
+        <push_message_only>false</push_message_only>
+        <recipient_fields>opened_by</recipient_fields>
+        <recipient_groups/>
+        <recipient_users/>
+        <reply_to/>
+        <send_self>false</send_self>
+        <sms_alternate/>
+        <style/>
+        <subject>Product Evaluation request ${number} rejected!</subject>
+        <subscribable>false</subscribable>
+        <sys_class_name>sysevent_email_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 14:25:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0ff70c35c3419f108d5ffa0ed40131b8</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Reproved Evaluation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_update_name>sysevent_email_action_0ff70c35c3419f108d5ffa0ed40131b8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 12:56:03</sys_updated_on>
+        <sys_version>2</sys_version>
+        <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+        <type>email</type>
+        <weight>0</weight>
+    </sysevent_email_action>
+</record_update>
