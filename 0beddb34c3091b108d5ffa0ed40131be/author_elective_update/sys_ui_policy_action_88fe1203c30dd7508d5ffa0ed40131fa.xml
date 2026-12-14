@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field>product</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-13 21:42:25</sys_created_on>
+        <sys_id>88fe1203c30dd7508d5ffa0ed40131fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>product</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_update_name>sys_ui_policy_action_88fe1203c30dd7508d5ffa0ed40131fa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-13 21:42:25</sys_updated_on>
+        <table>x_2336510_produc_0_evaluation</table>
+        <ui_policy/>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=88fe1203c30dd7508d5ffa0ed40131fa"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</application>
+        <file_path/>
+        <instance_id>275f73a33b749bd4c55a348aa4e45aab</instance_id>
+        <instance_name>dev504205</instance_name>
+        <name>sys_ui_policy_action_88fe1203c30dd7508d5ffa0ed40131fa</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>true</disabled><field>product</field><field_message/><field_message_type>none</field_message_type><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 21:42:25</sys_created_on><sys_id>88fe1203c30dd7508d5ffa0ed40131fa</sys_id><sys_mod_count>0</sys_mod_count><sys_name>product</sys_name><sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package><sys_policy/><sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope><sys_update_name>sys_ui_policy_action_88fe1203c30dd7508d5ffa0ed40131fa</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 21:42:25</sys_updated_on><table>x_2336510_produc_0_evaluation</table><ui_policy/><value/><value_action>ignore</value_action><visible>ignore</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=88fe1203c30dd7508d5ffa0ed40131fa"/></record_update>]]></payload>
+        <payload_hash>-1052870695</payload_hash>
+        <record_name>product</record_name>
+        <reverted_from/>
+        <source>c009ed7dc3c99f108d5ffa0ed401314c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-13 21:42:25</sys_created_on>
+        <sys_id>4cfe1203c30dd7508d5ffa0ed40131fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2715b695c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-13 21:42:25</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>0cfe1203070dd75024851152e79b9dfd</update_guid>
+        <update_guid_history>0cfe1203070dd75024851152e79b9dfd:-1052870695</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 03:54:53</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>6c4dc7352ed44189b98a3333ec8ba021</sys_id>
+        <sys_metadata>88fe1203c30dd7508d5ffa0ed40131fa</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>product</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_scope_delete display_value="">8ec223577be843969248629913591ce4</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_88fe1203c30dd7508d5ffa0ed40131fa</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_88fe1203c30dd7508d5ffa0ed40131fa">4cfe1203c30dd7508d5ffa0ed40131fe</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 03:54:53</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

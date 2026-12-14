@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
     <sys_ui_policy_action action="INSERT_OR_UPDATE">
         <cleared>false</cleared>
-        <disabled>ignore</disabled>
-        <field>rate</field>
+        <disabled>true</disabled>
+        <field>reproval_reason</field>
         <field_message/>
         <field_message_type>none</field_message_type>
-        <mandatory>true</mandatory>
+        <mandatory>ignore</mandatory>
         <sys_class_name>sys_ui_policy_action</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-13 21:42:23</sys_created_on>
-        <sys_id>ebee1203c30dd7508d5ffa0ed4013196</sys_id>
+        <sys_created_on>2026-12-14 03:58:14</sys_created_on>
+        <sys_id>98f47f07c3451b508d5ffa0ed401312d</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>rate</sys_name>
+        <sys_name>reproval_reason</sys_name>
         <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
-        <sys_update_name>sys_ui_policy_action_ebee1203c30dd7508d5ffa0ed4013196</sys_update_name>
+        <sys_update_name>sys_ui_policy_action_98f47f07c3451b508d5ffa0ed401312d</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-13 21:42:23</sys_updated_on>
+        <sys_updated_on>2026-12-14 03:58:14</sys_updated_on>
         <table>x_2336510_produc_0_evaluation</table>
-        <ui_policy/>
+        <ui_policy display_value="Reproval reason field only visible when Reproved">7fee1203c30dd7508d5ffa0ed40131d4</ui_policy>
         <value/>
         <value_action>ignore</value_action>
-        <visible>ignore</visible>
+        <visible>true</visible>
     </sys_ui_policy_action>
-    <sys_translated_text action="delete_multiple" query="documentkey=ebee1203c30dd7508d5ffa0ed4013196"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=98f47f07c3451b508d5ffa0ed401312d"/>
 </record_update>

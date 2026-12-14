@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
     <sys_ui_policy_action action="INSERT_OR_UPDATE">
         <cleared>false</cleared>
-        <disabled>ignore</disabled>
-        <field>description</field>
+        <disabled>true</disabled>
+        <field>opened_by</field>
         <field_message/>
         <field_message_type>none</field_message_type>
-        <mandatory>true</mandatory>
+        <mandatory>ignore</mandatory>
         <sys_class_name>sys_ui_policy_action</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-13 21:42:23</sys_created_on>
-        <sys_id>ebee1203c30dd7508d5ffa0ed401319c</sys_id>
+        <sys_created_on>2026-12-14 03:55:51</sys_created_on>
+        <sys_id>9564bbc3c3451b508d5ffa0ed40131af</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>description</sys_name>
+        <sys_name>opened_by</sys_name>
         <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
-        <sys_update_name>sys_ui_policy_action_ebee1203c30dd7508d5ffa0ed401319c</sys_update_name>
+        <sys_update_name>sys_ui_policy_action_9564bbc3c3451b508d5ffa0ed40131af</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-13 21:42:23</sys_updated_on>
+        <sys_updated_on>2026-12-14 03:55:51</sys_updated_on>
         <table>x_2336510_produc_0_evaluation</table>
-        <ui_policy/>
+        <ui_policy display_value="Fields read only when Completed or Reproved">ccfe1203c30dd7508d5ffa0ed40131ed</ui_policy>
         <value/>
         <value_action>ignore</value_action>
         <visible>ignore</visible>
     </sys_ui_policy_action>
-    <sys_translated_text action="delete_multiple" query="documentkey=ebee1203c30dd7508d5ffa0ed401319c"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=9564bbc3c3451b508d5ffa0ed40131af"/>
 </record_update>
