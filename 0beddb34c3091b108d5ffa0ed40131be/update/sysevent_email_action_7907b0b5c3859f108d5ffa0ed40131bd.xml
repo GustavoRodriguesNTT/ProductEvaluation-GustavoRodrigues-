@@ -63,7 +63,7 @@
 </tr>
 <tr>
 <td style="padding: 10px 13px; color: #64748b; font-weight: bold; border-bottom: 1px solid #dfe5ec;">Brand</td>
-<td style="padding: 10px 13px; border-bottom: 1px solid #dfe5ec;">${brand.name}</td>
+<td style="padding: 10px 13px; border-bottom: 1px solid #dfe5ec;">${product.brand}</td>
 </tr>
 <tr>
 <td style="padding: 10px 13px; color: #64748b; font-weight: bold;">Rate</td>
@@ -107,7 +107,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>7907b0b5c3859f108d5ffa0ed40131bd</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name>Approved Evaluation</sys_name>
         <sys_overrides/>
         <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
@@ -115,7 +115,7 @@
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name>sysevent_email_action_7907b0b5c3859f108d5ffa0ed40131bd</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-10 12:42:31</sys_updated_on>
+        <sys_updated_on>2026-12-15 05:19:48</sys_updated_on>
         <sys_version>2</sys_version>
         <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
         <type>email</type>
