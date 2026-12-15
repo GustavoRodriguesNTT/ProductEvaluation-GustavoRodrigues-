@@ -14,13 +14,15 @@ ProdEvalUtils.prototype = {
     initialize: function() {},
 
     /**
-     * Reference qualifier for the "product" variable of the Product Evaluation record producer (Story 14).
-     * Returns only products the logged-in user has not evaluated yet.
-     * Evaluations with state Reproved (7) do not count, so the product can be evaluated again.
+     * Reference qualifier for the "product" variable of the Product Evaluation record producer.
+     * Story 14: returns only products the logged-in user has not evaluated yet
+     * (evaluations with state Reproved (7) do not count, so the product can be evaluated again).
+     * Story 22: products that already have 5 evaluations are not available anymore.
      */
     refQualProduct: function() {
         var evaluatedProducts = [];
         var availableProducts = [];
+        var evaluationCount = {};
 
         // 1. Get products already evaluated by the logged-in user (ignoring reproved evaluations)
         var grEvaluation = new GlideRecord('x_2336510_produc_0_evaluation');
@@ -31,15 +33,32 @@ ProdEvalUtils.prototype = {
             evaluatedProducts.push(grEvaluation.getValue('product'));
         }
 
-        // 2. Get products that were not evaluated
+        // 2. Get products that were not evaluated by the logged-in user
         var grProduct = new GlideRecord('x_2336510_produc_0_product');
         grProduct.addQuery('sys_id', 'NOT IN', evaluatedProducts.join(','));
         grProduct.query();
-        while (grProduct.next()) {
-            availableProducts.push(grProduct.getUniqueValue());
+
+        // 3. Count evaluations per product
+        var gaEvaluation = new GlideAggregate('x_2336510_produc_0_evaluation');
+        gaEvaluation.groupBy('product');
+        gaEvaluation.addAggregate('COUNT');
+        gaEvaluation.query();
+        while (gaEvaluation.next()) {
+            var productId = gaEvaluation.getValue('product');
+            var count = parseInt(gaEvaluation.getAggregate('COUNT'));
+            evaluationCount[productId] = count;
         }
 
-        // 3. Return the filter applied by the reference qualifier
+        // 4. Filter products: only products with less than 5 evaluations are available
+        while (grProduct.next()) {
+            var currentProduct = grProduct.getUniqueValue();
+            var currentCount = evaluationCount[currentProduct] || 0;
+            if (currentCount < 5) {
+                availableProducts.push(currentProduct);
+            }
+        }
+
+        // 5. Return the filter applied by the reference qualifier
         return 'sys_idIN' + availableProducts.join(',');
     },
 
@@ -49,13 +68,13 @@ ProdEvalUtils.prototype = {
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-13 21:42:12</sys_created_on>
         <sys_id>70eedecfc3c9d7508d5ffa0ed401317c</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>ProdEvalUtils</sys_name>
         <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name>sys_script_include_70eedecfc3c9d7508d5ffa0ed401317c</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-13 21:42:12</sys_updated_on>
+        <sys_updated_on>2026-12-15 22:10:22</sys_updated_on>
     </sys_script_include>
 </record_update>
