@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_notification_email">
+    <par_notification_email action="INSERT_OR_UPDATE">
+        <message><![CDATA[<p>Hello, Customer Care team! Attached is the list of product evaluations created today. This is an automated message sent every day at 7 PM.</p>]]></message>
+        <recipients/>
+        <subject>Today's Evaluations</subject>
+        <sys_class_name>par_notification_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 20:20:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>2a5fdcfbc3811f508d5ffa0ed4013150</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_update_name>par_notification_email_2a5fdcfbc3811f508d5ffa0ed4013150</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 20:22:01</sys_updated_on>
+    </par_notification_email>
+</record_update>

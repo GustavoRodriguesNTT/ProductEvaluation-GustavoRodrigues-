@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization">
+    <par_visualization action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <certified>false</certified>
+        <description>Evaluations created today</description>
+        <macroponent display_value="List">7ff373544303121093711347efb8f23c</macroponent>
+        <name>Today's Evaluations</name>
+        <properties>{"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showHeader":true,"wrapTitle":true,"showLoadingIndicator":false,"showHeaderSeparator":true,"contextMenuActions":[],"headingLevel":2,"limit":10,"columnLimit":0,"maxCharLimit":40,"columnPreferenceKey":"","showPersonalization":false,"hideDotwalk":true,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":false,"showColumnSorting":false,"parFilter":"","allowAdditionalGroupByPerMetric":false,"parFilterConfig":[],"groupBy":[],"sortByOrder":"ORDERBY","followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","groupByField":"","showLinks":true,"wrapCellContent":"useLineBreaksUserPref","showViewAll":false,"showInlineEditing":false,"allowListPagination":true,"lineClamp":1,"headerTitleAlignment":"center","showBorder":true,"showExportOption":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Evaluation","sourceType":"table","tableOrViewName":"x_2336510_produc_0_evaluation","filterQuery":"sys_created_onONToday@javascript:gs.beginningOfToday()@javascript:gs.endOfToday()^ORDERBYDESCstate","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIzMzY1MTBfcHJvZHVjXzBfZXZhbHVhdGlvbjE3OTczNjU4NTc4ODg=","dataCategories":["trend","group","simple"]}],"filterConfigurations":[],"bareBorder":false,"additionalGroupByConfig":[],"showAdditionalGroupBySelector":false,"description":"Evaluations created today","componentId":"59mqrwf5","table":"x_2336510_produc_0_evaluation","sortBy":null,"columns":"number,product,opened_by,state,rate,reward,assigned_to","headerTitle":"Today's Evaluations"}</properties>
+        <requested_by/>
+        <required_translations>[{"comment":"","message":"Evaluations created today","code":"PAR_COMPONENT.5f5e547bc3811f508d5ffa0ed4013166"},{"comment":"","message":"No data available.","code":"PAR_COMPONENT.5f5e547bc3811f508d5ffa0ed4013166"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_COMPONENT.5f5e547bc3811f508d5ffa0ed4013166"},{"comment":"","message":"Today's Evaluations","code":"PAR_COMPONENT.5f5e547bc3811f508d5ffa0ed4013166"},{"comment":"","message":"Evaluations created today","code":"PAR_COMPONENT.5f5e547bc3811f508d5ffa0ed4013166"},{"comment":"","message":"Evaluation","code":"PAR_COMPONENT.5f5e547bc3811f508d5ffa0ed4013166"}]</required_translations>
+        <scheduled_count>1</scheduled_count>
+        <sys_class_name>par_visualization</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 20:16:07</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>5f5e547bc3811f508d5ffa0ed4013166</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Today's Evaluations</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_update_name>par_visualization_5f5e547bc3811f508d5ffa0ed4013166</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 20:20:26</sys_updated_on>
+        <type>List</type>
+    </par_visualization>
+</record_update>
