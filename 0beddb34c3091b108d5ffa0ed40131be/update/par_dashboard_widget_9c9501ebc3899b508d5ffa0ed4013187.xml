@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">03d4cdebc3899b508d5ffa0ed401312c</canvas>
+        <component display_value="Single score">d24d53f60350de7a652caf3188a46ed2</component>
+        <component_props>{"scoreSize":"auto","scoreAlignment":"center","headingPosition":"top","sparklineStyle":"area","scoreIcon":"clock-outline","iconStyle":"background","showScoreDate":false,"useRelativeScoreTime":false,"showScoreUpdateTime":true,"showZero":true,"wrapElements":false,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"center","wrapTitle":true,"showLoadingIndicator":false,"showHeaderSeparator":true,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":false,"useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{},"filterConfigurations":[],"componentId":"211mibl1","filterPerMetric":[],"sortBy":"value","configVersion":"23.0.0-ci-SNAPSHOT","colorConfig":{"type":"singleColor","values":[{"color":"4671ce0477903300fde1bfc26810612e","metric":"ZEdGaWJHVjRYekl6TXpZMU1UQmZjSEp2WkhWalh6QmZaWFpoYkhWaGRHbHZiakUzT1Rjek1EYzVNRGs0TnpVPTE3OTczMDc5MTA2Nzg=","iconColor":"4671ce0477903300fde1bfc26810612e"}]},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Evaluation","sourceType":"table","tableOrViewName":"x_2336510_produc_0_evaluation","filterQuery":"state=1","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIzMzY1MTBfcHJvZHVjXzBfZXZhbHVhdGlvbjE3OTczMDc5MDk4NzU=","dataCategories":["trend","group","simple"]}],"metrics":[{"dataSource":"dGFibGV4XzIzMzY1MTBfcHJvZHVjXzBfZXZhbHVhdGlvbjE3OTczMDc5MDk4NzU=","id":"ZEdGaWJHVjRYekl6TXpZMU1UQmZjSEp2WkhWalh6QmZaWFpoYkhWaGRHbHZiakUzT1Rjek1EYzVNRGs0TnpVPTE3OTczMDc5MTA2Nzg=","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary","label":"Number of records"}],"headerTitle":"Pending Approval Evaluations","description":"Number of pending approval evaluations","chartInteractionAction":"goToData"}</component_props>
+        <h>12</h>
+        <name>Pending Approval Evaluations</name>
+        <required_translations>[{"comment":"","message":"Evaluation","code":"PAR_DASHBOARD.03d4cdebc3899b508d5ffa0ed401312c.9c9501ebc3899b508d5ffa0ed4013187"},{"comment":"","message":"Pending Approval Evaluations","code":"PAR_DASHBOARD.03d4cdebc3899b508d5ffa0ed401312c.9c9501ebc3899b508d5ffa0ed4013187"},{"comment":"","message":"Number of pending approval evaluations","code":"PAR_DASHBOARD.03d4cdebc3899b508d5ffa0ed401312c.9c9501ebc3899b508d5ffa0ed4013187"},{"comment":"","message":"Number of records","code":"PAR_DASHBOARD.03d4cdebc3899b508d5ffa0ed401312c.9c9501ebc3899b508d5ffa0ed4013187"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.03d4cdebc3899b508d5ffa0ed401312c.9c9501ebc3899b508d5ffa0ed4013187"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.03d4cdebc3899b508d5ffa0ed401312c.9c9501ebc3899b508d5ffa0ed4013187"}]</required_translations>
+        <stored_component display_value="Pending Approval Evaluations">d9d20de7c3899b508d5ffa0ed40131fc</stored_component>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-15 04:28:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9c9501ebc3899b508d5ffa0ed4013187</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Pending Approval Evaluations</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_update_name>par_dashboard_widget_9c9501ebc3899b508d5ffa0ed4013187</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-15 04:33:58</sys_updated_on>
+        <visualization/>
+        <w>12</w>
+        <widget_props/>
+        <x>12</x>
+        <y>0</y>
+    </par_dashboard_widget>
+</record_update>
