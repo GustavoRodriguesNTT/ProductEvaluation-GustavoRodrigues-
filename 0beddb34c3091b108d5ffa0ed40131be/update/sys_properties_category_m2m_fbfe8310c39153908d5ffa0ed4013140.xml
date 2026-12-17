@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties_category_m2m">
+    <sys_properties_category_m2m action="INSERT_OR_UPDATE">
+        <category display_value="Geolocation Integration Properties">96fecbdcc35153908d5ffa0ed401316c</category>
+        <order>150</order>
+        <property display_value="x_2336510_produc_0.geolocation_endpoint" name="x_2336510_produc_0.geolocation_endpoint">17fe0310c39153908d5ffa0ed40131e9</property>
+        <sys_class_name>sys_properties_category_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-17 22:24:48</sys_created_on>
+        <sys_id>fbfe8310c39153908d5ffa0ed4013140</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2336510_produc_0.geolocation_endpoint.Geolocation Integration Properties</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
+        <sys_update_name>sys_properties_category_m2m_fbfe8310c39153908d5ffa0ed4013140</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-17 22:24:48</sys_updated_on>
+    </sys_properties_category_m2m>
+</record_update>

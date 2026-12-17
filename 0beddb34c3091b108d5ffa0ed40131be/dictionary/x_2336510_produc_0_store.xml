@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="efaa6b3cc3491b108d5ffa0ed401313f" extends="cmn_location" label="Store" max_length="40" name="x_2336510_produc_0_store" type="collection">
-        <element choice="1" label="ViaCEP integration status" max_length="40" name="via_cep_integration_status" type="choice">
+        <element choice="1" label="ZIP integration status" max_length="40" name="via_cep_integration_status" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Integration failure" sequence="300" value="4"/>
                 <element inactive_on_update="false" label="Integrating" sequence="100" value="2"/>
                 <element inactive_on_update="false" label="Integration success" sequence="200" value="3"/>
             </choice>
         </element>
-        <element label="ViaCEP integration error message" max_length="255" name="via_cep_integration_error_message" type="string"/>
+        <element label="ZIP integration error message" max_length="255" name="via_cep_integration_error_message" type="string"/>
+        <element label="Geolocation integration error message" max_length="255" name="geolocation_integration_error_message" type="string"/>
+        <element choice="1" label="Geolocation integration status" max_length="40" name="geolocation_integration_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Integration failure" sequence="300" value="4"/>
+                <element inactive_on_update="false" label="Integrating" sequence="100" value="2"/>
+                <element inactive_on_update="false" label="Integration success" sequence="200" value="3"/>
+            </choice>
+        </element>
     </element>
 </database>

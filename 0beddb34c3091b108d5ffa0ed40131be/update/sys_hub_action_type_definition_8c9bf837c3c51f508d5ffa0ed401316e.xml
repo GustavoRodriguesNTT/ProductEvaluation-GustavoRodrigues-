@@ -16,7 +16,7 @@
         <flow_priority/>
         <ih_action>true</ih_action>
         <internal_name>viacep_api_action</internal_name>
-        <label_cache>[{"name":"{{action.cep}}","label":"action➛CEP","type":"action","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].endpoint}}","label":"step➛Variables initialization➛Endpoint","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].format}}","label":"step➛Variables initialization➛Format","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[bad17fc5-2b5b-4908-8024-26706a825db5].response_body}}","label":"step➛REST step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].root}}","label":"step➛Parse response body➛root","type":"step","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Object","co_type_name":"FD8eefcd5811d113902640d9e24b0288ac","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","uiUniqueId":"239a95f7-a6b2-491f-a71e-5997cebc9b22"}},{"name":"{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].__step_status__.code}}","label":"step➛Parse response body➛Step Status➛Code","type":"step","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{}}]</label_cache>
+        <label_cache>[{"name":"{{action.cep}}","label":"action➛CEP","type":"action","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].endpoint}}","label":"step➛Variables initialization➛Endpoint","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].format}}","label":"step➛Variables initialization➛Format","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[bad17fc5-2b5b-4908-8024-26706a825db5].response_body}}","label":"step➛REST step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].__step_status__.code}}","label":"step➛Parse response body➛Step Status➛Code","type":"step","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].root}}","label":"step➛Parse response body➛root","type":"step","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].root.error}}","label":"step➛Parse response body➛root➛error","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}}]</label_cache>
         <master_snapshot>94b0d9d8c3d113908d5ffa0ed401315a</master_snapshot>
         <master_snapshot_digest/>
         <name>ViaCEP API Action</name>
@@ -31,7 +31,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>8c9bf837c3c51f508d5ffa0ed401316e</sys_id>
-        <sys_mod_count>11</sys_mod_count>
+        <sys_mod_count>18</sys_mod_count>
         <sys_name>ViaCEP API Action</sys_name>
         <sys_overrides/>
         <sys_package display_value="Product Evaluation" source="x_2336510_produc_0">0beddb34c3091b108d5ffa0ed40131be</sys_package>
@@ -39,7 +39,7 @@
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_8c9bf837c3c51f508d5ffa0ed401316e</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:13:00</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:53</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
@@ -128,10 +128,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-15 22:26:12</sys_created_on>
         <sys_id>302c70b7c3c51f508d5ffa0ed401318c</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:10:06</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:10:24</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=302c70b7c3c51f508d5ffa0ed401318c"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -265,11 +265,11 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-15 22:26:13</sys_created_on>
         <sys_id>c52c70b7c3c51f508d5ffa0ed40131ce</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-15 22:26:13</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:10:24</sys_updated_on>
         <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
-        <value>{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].endpoint}}{{action.cep}}/{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].format}}</value>
+        <value>{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].endpoint}}{{action.cep}}.{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].format}}</value>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>capabilities</field>
@@ -650,10 +650,10 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:09:32</sys_created_on>
         <sys_id>8eefcd58c3d113908d5ffa0ed40131a5</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:09:32</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:10:24</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=8eefcd58c3d113908d5ffa0ed40131a5"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -664,10 +664,10 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:09:32</sys_created_on>
         <sys_id>8aefcd58c3d113908d5ffa0ed40131cf</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:09:32</sys_updated_on>
-        <value>{"name":"root","children":[{"name":"cep","children":[],"type":"string","jpath":"$.cep","previewValue":"20081-240"},{"name":"logradouro","children":[],"type":"string","jpath":"$.logradouro","previewValue":"Praça Mauá"},{"name":"complemento","children":[],"type":"string","jpath":"$.complemento","previewValue":"lado ímpar"},{"name":"unidade","children":[],"type":"string","jpath":"$.unidade","previewValue":""},{"name":"bairro","children":[],"type":"string","jpath":"$.bairro","previewValue":"Centro"},{"name":"localidade","children":[],"type":"string","jpath":"$.localidade","previewValue":"Rio de Janeiro"},{"name":"uf","children":[],"type":"string","jpath":"$.uf","previewValue":"RJ"},{"name":"estado","children":[],"type":"string","jpath":"$.estado","previewValue":"Rio de Janeiro"},{"name":"regiao","children":[],"type":"string","jpath":"$.regiao","previewValue":"Sudeste"},{"name":"ibge","children":[],"type":"string","jpath":"$.ibge","previewValue":"3304557"},{"name":"gia","children":[],"type":"string","jpath":"$.gia","previewValue":""},{"name":"ddd","children":[],"type":"string","jpath":"$.ddd","previewValue":"21"},{"name":"siafi","children":[],"type":"string","jpath":"$.siafi","previewValue":"6001"},{"name":"erro","children":[],"type":"string","jpath":"$.erro","previewValue":"true"}],"type":"object","jpath":"$","previewValue":""}</value>
+        <sys_updated_on>2026-12-17 22:10:24</sys_updated_on>
+        <value>{"name":"root","children":[{"name":"cep","children":[],"type":"string","jpath":"$.cep","previewValue":"01001-000"},{"name":"logradouro","children":[],"type":"string","jpath":"$.logradouro","previewValue":"Praça da Sé"},{"name":"complemento","children":[],"type":"string","jpath":"$.complemento","previewValue":"lado ímpar"},{"name":"unidade","children":[],"type":"string","jpath":"$.unidade","previewValue":""},{"name":"bairro","children":[],"type":"string","jpath":"$.bairro","previewValue":"Sé"},{"name":"localidade","children":[],"type":"string","jpath":"$.localidade","previewValue":"São Paulo"},{"name":"uf","children":[],"type":"string","jpath":"$.uf","previewValue":"SP"},{"name":"estado","children":[],"type":"string","jpath":"$.estado","previewValue":"São Paulo"},{"name":"regiao","children":[],"type":"string","jpath":"$.regiao","previewValue":"Sudeste"},{"name":"ibge","children":[],"type":"string","jpath":"$.ibge","previewValue":"3550308"},{"name":"error","children":[],"type":"string","jpath":"$.error","previewValue":"true"}],"type":"object","jpath":"$","previewValue":""}</value>
         <variable display_value="Target">4674240787523300f917e55936cb0b0e</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -678,10 +678,22 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:09:32</sys_created_on>
         <sys_id>caefcd58c3d113908d5ffa0ed40131d0</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:09:32</sys_updated_on>
-        <value>{"cep": "20081-240", "logradouro": "Praça Mauá", "complemento": "lado ímpar", "unidade": "", "bairro": "Centro", "localidade": "Rio de Janeiro", "uf": "RJ", "estado": "Rio de Janeiro", "regiao": "Sudeste", "ibge": "3304557", "gia": "", "ddd": "21", "siafi": "6001", "erro": "true"}</value>
+        <sys_updated_on>2026-12-17 22:10:24</sys_updated_on>
+        <value>{&#13;
+  "cep": "01001-000",&#13;
+  "logradouro": "Praça da Sé",&#13;
+  "complemento": "lado ímpar",&#13;
+  "unidade": "",&#13;
+  "bairro": "Sé",&#13;
+  "localidade": "São Paulo",&#13;
+  "uf": "SP",&#13;
+  "estado": "São Paulo",&#13;
+  "regiao": "Sudeste",&#13;
+  "ibge": "3550308",&#13;
+  "error": true&#13;
+}</value>
         <variable display_value="Sample payload">d335ac0787523300f917e55936cb0b1d</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_8eefcd58c3d113908d5ffa0ed40131a5^id=8eefcd58c3d113908d5ffa0ed40131a5"/>
@@ -727,17 +739,17 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
     <sys_hub_step_ext_output action="delete_multiple" query="model=8eefcd58c3d113908d5ffa0ed40131a5^sys_idNOT INcaefcd58c3d113908d5ffa0ed40131af"/>
     <sys_complex_object action="INSERT_OR_UPDATE">
         <label/>
-        <name>FD8eefcd5811d113902640d9e24b0288ac</name>
+        <name>FDbcbbc3187951539023bdf1f58a0f5137</name>
         <namespace>FlowDesigner</namespace>
         <scope_name>0beddb34c3091b108d5ffa0ed40131be</scope_name>
-        <serialized_content>{"FlowDesigner:FD8eefcd5811d113902640d9e24b0288ac":{"estado":"String","estado.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"estado\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"d6d44f4a-b220-4301-8863-4aa9c28c6e4e\"}"},"ddd":"String","ddd.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ddd\",\"mandatory\":\"false\",\"order\":\"12\",\"max_length\":\"0\",\"uiUniqueId\":\"6c0e4b5d-4fc0-4646-b15f-b7d53365bfba\"}"},"erro":"String","erro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"erro\",\"mandatory\":\"false\",\"order\":\"14\",\"max_length\":\"0\",\"uiUniqueId\":\"0e5ce4a9-ec9d-470d-919b-2fb993a0b14f\"}"},"bairro":"String","bairro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"bairro\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"2bc57fe2-4292-48a7-93e1-cd3b459bfde5\"}"},"ibge":"String","ibge.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ibge\",\"mandatory\":\"false\",\"order\":\"10\",\"max_length\":\"0\",\"uiUniqueId\":\"8209b23f-9eed-4847-96ef-4733f0126188\"}"},"localidade":"String","localidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"localidade\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"80d5c9dc-440f-4f9b-96d3-213635e9e369\"}"},"unidade":"String","unidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"unidade\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"c1250a0f-a8ca-4b15-998e-802469ed4726\"}"},"regiao":"String","regiao.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"regiao\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"90d6619f-2963-4c50-aa38-c2e1638a4ecd\"}"},"siafi":"String","siafi.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"siafi\",\"mandatory\":\"false\",\"order\":\"13\",\"max_length\":\"0\",\"uiUniqueId\":\"64734d86-aa58-4a4c-8373-f4910d4b21cb\"}"},"cep":"String","cep.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"cep\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"431d1be1-70f4-4bc2-ad12-efddb5855990\"}"},"uf":"String","uf.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"uf\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"853b248f-a520-479b-976f-26c05f43e560\"}"},"complemento":"String","complemento.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"complemento\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"28513a25-f3dc-4b1b-ba99-4eccc80605d9\"}"},"logradouro":"String","logradouro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"logradouro\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"2ac356ce-be28-45a5-b0f7-860490fd6bfd\"}"},"gia":"String","gia.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"gia\",\"mandatory\":\"false\",\"order\":\"11\",\"max_length\":\"0\",\"uiUniqueId\":\"9303e0d6-7427-4d35-94a4-799ba0ca16db\"}"}},"FlowDesigner:FD8eefcd5811d113902640d9e24b0288ac.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"root\",\"mandatory\":\"false\",\"uiUniqueId\":\"239a95f7-a6b2-491f-a71e-5997cebc9b22\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FD8eefcd5811d113902640d9e24b0288ac\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}</serialized_content>
+        <serialized_content>{"FlowDesigner:FDbcbbc3187951539023bdf1f58a0f5137":{"uf":"String","uf.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"uf\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"ee80d909-2ee6-4b7c-9dd5-0570268cb9b2\"}"},"estado":"String","estado.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"estado\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"d15cd7d2-a801-492e-a728-c2763702977a\"}"},"complemento":"String","complemento.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"complemento\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0a43b412-0840-4263-8ee2-59ee705a812e\"}"},"bairro":"String","bairro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"bairro\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"c1380769-bec6-42b7-b60c-d5edfcf39d32\"}"},"ibge":"String","ibge.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ibge\",\"mandatory\":\"false\",\"order\":\"10\",\"max_length\":\"0\",\"uiUniqueId\":\"3a134677-1e1b-445d-87e5-5d32dae18be4\"}"},"localidade":"String","localidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"localidade\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"b8d8b0be-0a93-4ab0-8eeb-da77df3c3b61\"}"},"logradouro":"String","logradouro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"logradouro\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"d419bba8-a4b9-4fa8-a255-0ccd6c0c5579\"}"},"unidade":"String","unidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"unidade\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"0cd030c7-900b-40b7-be88-0017f7394b1c\"}"},"regiao":"String","regiao.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"regiao\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"32dcd816-e042-4d40-83f6-8b34661e4575\"}"},"error":"String","error.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"error\",\"mandatory\":\"false\",\"order\":\"11\",\"max_length\":\"0\",\"uiUniqueId\":\"9cdd4750-57b1-4f66-81a6-5edceeda1996\"}"},"cep":"String","cep.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"cep\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"b1b084af-d138-47df-96b1-7d3e912ef4bb\"}"}},"FlowDesigner:FDbcbbc3187951539023bdf1f58a0f5137.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"root\",\"mandatory\":\"false\",\"uiUniqueId\":\"eacef316-cf00-4953-a089-e93ca14b06f3\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDbcbbc3187951539023bdf1f58a0f5137\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}</serialized_content>
         <sys_class_name>sys_complex_object</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-17 13:09:32</sys_created_on>
+        <sys_created_on>2026-12-17 22:10:24</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
-        <sys_id>06efcd58c3d113908d5ffa0ed40131ad</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_id>b0bbc318c35153908d5ffa0ed4013138</sys_id>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -745,14 +757,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:57</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:50</sys_updated_on>
         <type>complex_object_schema</type>
     </sys_complex_object>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>co_type_name=FD8eefcd5811d113902640d9e24b0288ac,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=239a95f7-a6b2-491f-a71e-5997cebc9b22</attributes>
+        <attributes>co_type_name=FDbcbbc3187951539023bdf1f58a0f5137,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=eacef316-cf00-4953-a089-e93ca14b06f3</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -812,14 +824,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:09:32</sys_created_on>
         <sys_id>caefcd58c3d113908d5ffa0ed40131af</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:09:32</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:10:24</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -945,16 +957,16 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
     <sys_hub_action_output action="delete_multiple" query="model=8c9bf837c3c51f508d5ffa0ed401316e^sys_idNOT IN12001598c3d113908d5ffa0ed40131bc,8d2c70b7c3c51f508d5ffa0ed40131d7,8d2c70b7c3c51f508d5ffa0ed40131e1"/>
     <sys_complex_object action="INSERT_OR_UPDATE">
         <label/>
-        <name>FD9e00159860d113909f0299a1b02a9eba</name>
+        <name>FD05bbc31805515390107a9f1ebf59af4e</name>
         <namespace>FlowDesigner</namespace>
         <scope_name>0beddb34c3091b108d5ffa0ed40131be</scope_name>
-        <serialized_content>{"FlowDesigner:FD9e00159860d113909f0299a1b02a9eba":{"estado":"String","estado.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"estado\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"d6d44f4a-b220-4301-8863-4aa9c28c6e4e\"}"},"ddd":"String","ddd.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ddd\",\"mandatory\":\"false\",\"order\":\"12\",\"max_length\":\"0\",\"uiUniqueId\":\"6c0e4b5d-4fc0-4646-b15f-b7d53365bfba\"}"},"erro":"String","erro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"erro\",\"mandatory\":\"false\",\"order\":\"14\",\"max_length\":\"0\",\"uiUniqueId\":\"0e5ce4a9-ec9d-470d-919b-2fb993a0b14f\"}"},"bairro":"String","bairro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"bairro\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"2bc57fe2-4292-48a7-93e1-cd3b459bfde5\"}"},"ibge":"String","ibge.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ibge\",\"mandatory\":\"false\",\"order\":\"10\",\"max_length\":\"0\",\"uiUniqueId\":\"8209b23f-9eed-4847-96ef-4733f0126188\"}"},"localidade":"String","localidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"localidade\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"80d5c9dc-440f-4f9b-96d3-213635e9e369\"}"},"unidade":"String","unidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"unidade\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"c1250a0f-a8ca-4b15-998e-802469ed4726\"}"},"regiao":"String","regiao.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"regiao\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"90d6619f-2963-4c50-aa38-c2e1638a4ecd\"}"},"siafi":"String","siafi.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"siafi\",\"mandatory\":\"false\",\"order\":\"13\",\"max_length\":\"0\",\"uiUniqueId\":\"64734d86-aa58-4a4c-8373-f4910d4b21cb\"}"},"cep":"String","cep.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"cep\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"431d1be1-70f4-4bc2-ad12-efddb5855990\"}"},"uf":"String","uf.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"uf\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"853b248f-a520-479b-976f-26c05f43e560\"}"},"complemento":"String","complemento.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"complemento\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"28513a25-f3dc-4b1b-ba99-4eccc80605d9\"}"},"logradouro":"String","logradouro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"logradouro\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"2ac356ce-be28-45a5-b0f7-860490fd6bfd\"}"},"gia":"String","gia.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"gia\",\"mandatory\":\"false\",\"order\":\"11\",\"max_length\":\"0\",\"uiUniqueId\":\"9303e0d6-7427-4d35-94a4-799ba0ca16db\"}"}},"FlowDesigner:FD9e00159860d113909f0299a1b02a9eba.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"e4a75bad-6778-432a-a34c-5c89734e3eb3\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Location\",\"mandatory\":\"false\",\"uiUniqueId\":\"e726e5cc-ddc9-4c24-9caf-f481d3589ef2\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FD9e00159860d113909f0299a1b02a9eba\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"239a95f7-a6b2-491f-a71e-5997cebc9b22\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}</serialized_content>
+        <serialized_content>{"FlowDesigner:FD05bbc31805515390107a9f1ebf59af4e":{"uf":"String","uf.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"uf\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"ee80d909-2ee6-4b7c-9dd5-0570268cb9b2\"}"},"estado":"String","estado.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"estado\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"d15cd7d2-a801-492e-a728-c2763702977a\"}"},"complemento":"String","complemento.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"complemento\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0a43b412-0840-4263-8ee2-59ee705a812e\"}"},"bairro":"String","bairro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"bairro\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"c1380769-bec6-42b7-b60c-d5edfcf39d32\"}"},"ibge":"String","ibge.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ibge\",\"mandatory\":\"false\",\"order\":\"10\",\"max_length\":\"0\",\"uiUniqueId\":\"3a134677-1e1b-445d-87e5-5d32dae18be4\"}"},"localidade":"String","localidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"localidade\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"b8d8b0be-0a93-4ab0-8eeb-da77df3c3b61\"}"},"logradouro":"String","logradouro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"logradouro\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"d419bba8-a4b9-4fa8-a255-0ccd6c0c5579\"}"},"unidade":"String","unidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"unidade\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"0cd030c7-900b-40b7-be88-0017f7394b1c\"}"},"regiao":"String","regiao.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"regiao\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"32dcd816-e042-4d40-83f6-8b34661e4575\"}"},"error":"String","error.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"error\",\"mandatory\":\"false\",\"order\":\"11\",\"max_length\":\"0\",\"uiUniqueId\":\"9cdd4750-57b1-4f66-81a6-5edceeda1996\"}"},"cep":"String","cep.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"cep\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"b1b084af-d138-47df-96b1-7d3e912ef4bb\"}"}},"FlowDesigner:FD05bbc31805515390107a9f1ebf59af4e.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"e4a75bad-6778-432a-a34c-5c89734e3eb3\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Location\",\"mandatory\":\"false\",\"uiUniqueId\":\"c15585b9-7af8-4055-a46b-b00bf0da8b1d\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FD05bbc31805515390107a9f1ebf59af4e\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"eacef316-cf00-4953-a089-e93ca14b06f3\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}</serialized_content>
         <sys_class_name>sys_complex_object</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-17 13:10:06</sys_created_on>
+        <sys_created_on>2026-12-17 22:10:24</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
-        <sys_id>92001598c3d113908d5ffa0ed40131bb</sys_id>
+        <sys_id>09bbc318c35153908d5ffa0ed401314e</sys_id>
         <sys_mod_count>2</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
@@ -963,14 +975,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:57</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:50</sys_updated_on>
         <type>complex_object_schema</type>
     </sys_complex_object>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>co_type_name=FD9e00159860d113909f0299a1b02a9eba,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,sourceId=e4a75bad-6778-432a-a34c-5c89734e3eb3,sourceType=step,sourceUiUniqueId=239a95f7-a6b2-491f-a71e-5997cebc9b22,uiType=object,uiTypeLabel=Object,uiUniqueId=e726e5cc-ddc9-4c24-9caf-f481d3589ef2</attributes>
+        <attributes>co_type_name=FD05bbc31805515390107a9f1ebf59af4e,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,sourceId=e4a75bad-6778-432a-a34c-5c89734e3eb3,sourceType=step,sourceUiUniqueId=eacef316-cf00-4953-a089-e93ca14b06f3,uiType=object,uiTypeLabel=Object,uiUniqueId=c15585b9-7af8-4055-a46b-b00bf0da8b1d</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -1032,14 +1044,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:10:06</sys_created_on>
         <sys_id>12001598c3d113908d5ffa0ed40131bc</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:10:06</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:10:24</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1208,14 +1220,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-15 22:26:13</sys_created_on>
         <sys_id>8d2c70b7c3c51f508d5ffa0ed40131e1</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>15</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:57</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:50</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1244,17 +1256,17 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
     <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=cd2c70b7c3c51f508d5ffa0ed40131f7^sys_idNOT IN9e6011d8c3d113908d5ffa0ed40131a9"/>
     <sys_hub_status_condition action="INSERT_OR_UPDATE">
         <action_status_metadata_id display_value="Created 2026-12-15 19:26:13">cd2c70b7c3c51f508d5ffa0ed40131f7</action_status_metadata_id>
-        <condition>{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].__step_status__.code}}!=0</condition>
+        <condition>{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].root.error}}=true</condition>
         <dont_treat_as_error>true</dont_treat_as_error>
         <label>Invalid zip code</label>
         <order>1</order>
-        <status>{"version":"1.0","serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":"nvalid format for zip codeI"}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"4adfb7bc-9d67-498d-88d0-8d6c3d584fed\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</status>
+        <status>{"version":"1.0","serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":"400"}},"message":{"$cv":{"$c":"java.lang.String","$v":"Invalid format for zip code"}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"4adfb7bc-9d67-498d-88d0-8d6c3d584fed\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</status>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:11:44</sys_created_on>
         <sys_id>9e6011d8c3d113908d5ffa0ed40131a9</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:11:44</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:11:10</sys_updated_on>
     </sys_hub_status_condition>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>cep</element>
@@ -1354,17 +1366,17 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
     <sys_hub_action_plan action="INSERT_OR_UPDATE">
         <action_id display_value="ViaCEP API Action">8c9bf837c3c51f508d5ffa0ed401316e</action_id>
         <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_hub_action_plan","id":"f8b01dd8c3d113908d5ffa0ed401311d","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
-        <snapshot>bcb01dd8c3d113908d5ffa0ed4013115</snapshot>
+        <snapshot>194ccb58c35153908d5ffa0ed401315c</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:13:00</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>f8b01dd8c3d113908d5ffa0ed401311d</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:13:00</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:53</sys_updated_on>
     </sys_hub_action_plan>
     <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
@@ -1381,7 +1393,7 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <description/>
         <flow_priority/>
         <internal_name>viacep_api_action</internal_name>
-        <label_cache>[{"name":"{{action.cep}}","label":"action➛CEP","type":"action","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].endpoint}}","label":"step➛Variables initialization➛Endpoint","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].format}}","label":"step➛Variables initialization➛Format","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[bad17fc5-2b5b-4908-8024-26706a825db5].response_body}}","label":"step➛REST step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].root}}","label":"step➛Parse response body➛root","type":"step","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{"uiTypeLabel":"Object","co_type_name":"FD8eefcd5811d113902640d9e24b0288ac","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","uiUniqueId":"239a95f7-a6b2-491f-a71e-5997cebc9b22"}},{"name":"{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].__step_status__.code}}","label":"step➛Parse response body➛Step Status➛Code","type":"step","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{}}]</label_cache>
+        <label_cache>[{"name":"{{action.cep}}","label":"action➛CEP","type":"action","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].endpoint}}","label":"step➛Variables initialization➛Endpoint","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].format}}","label":"step➛Variables initialization➛Format","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":""}},{"name":"{{step[bad17fc5-2b5b-4908-8024-26706a825db5].response_body}}","label":"step➛REST step➛Response Body","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{"hidden_for":"DATASTREAM"}},{"name":"{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].__step_status__.code}}","label":"step➛Parse response body➛Step Status➛Code","type":"step","ref":"","reference_display":"","base_type":"integer","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].root}}","label":"step➛Parse response body➛root","type":"step","ref":"","reference_display":"","base_type":"object","parent_table_name":"","column_name":"","choices":null,"attributes":{}},{"name":"{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].root.error}}","label":"step➛Parse response body➛root➛error","type":"step","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}}]</label_cache>
         <master>true</master>
         <name>ViaCEP API Action</name>
         <natlang/>
@@ -1394,7 +1406,7 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>94b0d9d8c3d113908d5ffa0ed401315a</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -1402,7 +1414,7 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:58</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:52</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_snapshot>
@@ -1491,10 +1503,10 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:12:59</sys_created_on>
         <sys_id>28b0d9d8c3d113908d5ffa0ed40131d7</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:53</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=28b0d9d8c3d113908d5ffa0ed40131d7"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1505,10 +1517,22 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:12:59</sys_created_on>
         <sys_id>28b0d9d8c3d113908d5ffa0ed40131ec</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
-        <value>{"cep": "20081-240", "logradouro": "Praça Mauá", "complemento": "lado ímpar", "unidade": "", "bairro": "Centro", "localidade": "Rio de Janeiro", "uf": "RJ", "estado": "Rio de Janeiro", "regiao": "Sudeste", "ibge": "3304557", "gia": "", "ddd": "21", "siafi": "6001", "erro": "true"}</value>
+        <sys_updated_on>2026-12-17 22:12:53</sys_updated_on>
+        <value>{&#13;
+  "cep": "01001-000",&#13;
+  "logradouro": "Praça da Sé",&#13;
+  "complemento": "lado ímpar",&#13;
+  "unidade": "",&#13;
+  "bairro": "Sé",&#13;
+  "localidade": "São Paulo",&#13;
+  "uf": "SP",&#13;
+  "estado": "São Paulo",&#13;
+  "regiao": "Sudeste",&#13;
+  "ibge": "3550308",&#13;
+  "error": true&#13;
+}</value>
         <variable display_value="Sample payload">d335ac0787523300f917e55936cb0b1d</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1519,10 +1543,10 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:12:59</sys_created_on>
         <sys_id>e0b0d9d8c3d113908d5ffa0ed40131ec</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
-        <value>{"name":"root","children":[{"name":"cep","children":[],"type":"string","jpath":"$.cep","previewValue":"20081-240"},{"name":"logradouro","children":[],"type":"string","jpath":"$.logradouro","previewValue":"Praça Mauá"},{"name":"complemento","children":[],"type":"string","jpath":"$.complemento","previewValue":"lado ímpar"},{"name":"unidade","children":[],"type":"string","jpath":"$.unidade","previewValue":""},{"name":"bairro","children":[],"type":"string","jpath":"$.bairro","previewValue":"Centro"},{"name":"localidade","children":[],"type":"string","jpath":"$.localidade","previewValue":"Rio de Janeiro"},{"name":"uf","children":[],"type":"string","jpath":"$.uf","previewValue":"RJ"},{"name":"estado","children":[],"type":"string","jpath":"$.estado","previewValue":"Rio de Janeiro"},{"name":"regiao","children":[],"type":"string","jpath":"$.regiao","previewValue":"Sudeste"},{"name":"ibge","children":[],"type":"string","jpath":"$.ibge","previewValue":"3304557"},{"name":"gia","children":[],"type":"string","jpath":"$.gia","previewValue":""},{"name":"ddd","children":[],"type":"string","jpath":"$.ddd","previewValue":"21"},{"name":"siafi","children":[],"type":"string","jpath":"$.siafi","previewValue":"6001"},{"name":"erro","children":[],"type":"string","jpath":"$.erro","previewValue":"true"}],"type":"object","jpath":"$","previewValue":""}</value>
+        <sys_updated_on>2026-12-17 22:12:53</sys_updated_on>
+        <value>{"name":"root","children":[{"name":"cep","children":[],"type":"string","jpath":"$.cep","previewValue":"01001-000"},{"name":"logradouro","children":[],"type":"string","jpath":"$.logradouro","previewValue":"Praça da Sé"},{"name":"complemento","children":[],"type":"string","jpath":"$.complemento","previewValue":"lado ímpar"},{"name":"unidade","children":[],"type":"string","jpath":"$.unidade","previewValue":""},{"name":"bairro","children":[],"type":"string","jpath":"$.bairro","previewValue":"Sé"},{"name":"localidade","children":[],"type":"string","jpath":"$.localidade","previewValue":"São Paulo"},{"name":"uf","children":[],"type":"string","jpath":"$.uf","previewValue":"SP"},{"name":"estado","children":[],"type":"string","jpath":"$.estado","previewValue":"São Paulo"},{"name":"regiao","children":[],"type":"string","jpath":"$.regiao","previewValue":"Sudeste"},{"name":"ibge","children":[],"type":"string","jpath":"$.ibge","previewValue":"3550308"},{"name":"error","children":[],"type":"string","jpath":"$.error","previewValue":"true"}],"type":"object","jpath":"$","previewValue":""}</value>
         <variable display_value="Target">4674240787523300f917e55936cb0b0e</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_step_ext_output_28b0d9d8c3d113908d5ffa0ed40131d7^id=28b0d9d8c3d113908d5ffa0ed40131d7"/>
@@ -1571,14 +1595,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <name>FDe4b0d9d860d113902ad73c7cbadfc5dc</name>
         <namespace>FlowDesigner</namespace>
         <scope_name>0beddb34c3091b108d5ffa0ed40131be</scope_name>
-        <serialized_content>{"FlowDesigner:FDe4b0d9d860d113902ad73c7cbadfc5dc":{"estado":"String","estado.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"estado\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"d6d44f4a-b220-4301-8863-4aa9c28c6e4e\"}"},"ddd":"String","ddd.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ddd\",\"mandatory\":\"false\",\"order\":\"12\",\"max_length\":\"0\",\"uiUniqueId\":\"6c0e4b5d-4fc0-4646-b15f-b7d53365bfba\"}"},"erro":"String","erro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"erro\",\"mandatory\":\"false\",\"order\":\"14\",\"max_length\":\"0\",\"uiUniqueId\":\"0e5ce4a9-ec9d-470d-919b-2fb993a0b14f\"}"},"bairro":"String","bairro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"bairro\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"2bc57fe2-4292-48a7-93e1-cd3b459bfde5\"}"},"ibge":"String","ibge.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ibge\",\"mandatory\":\"false\",\"order\":\"10\",\"max_length\":\"0\",\"uiUniqueId\":\"8209b23f-9eed-4847-96ef-4733f0126188\"}"},"localidade":"String","localidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"localidade\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"80d5c9dc-440f-4f9b-96d3-213635e9e369\"}"},"unidade":"String","unidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"unidade\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"c1250a0f-a8ca-4b15-998e-802469ed4726\"}"},"regiao":"String","regiao.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"regiao\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"90d6619f-2963-4c50-aa38-c2e1638a4ecd\"}"},"siafi":"String","siafi.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"siafi\",\"mandatory\":\"false\",\"order\":\"13\",\"max_length\":\"0\",\"uiUniqueId\":\"64734d86-aa58-4a4c-8373-f4910d4b21cb\"}"},"cep":"String","cep.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"cep\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"431d1be1-70f4-4bc2-ad12-efddb5855990\"}"},"uf":"String","uf.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"uf\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"853b248f-a520-479b-976f-26c05f43e560\"}"},"complemento":"String","complemento.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"complemento\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"28513a25-f3dc-4b1b-ba99-4eccc80605d9\"}"},"logradouro":"String","logradouro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"logradouro\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"2ac356ce-be28-45a5-b0f7-860490fd6bfd\"}"},"gia":"String","gia.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"gia\",\"mandatory\":\"false\",\"order\":\"11\",\"max_length\":\"0\",\"uiUniqueId\":\"9303e0d6-7427-4d35-94a4-799ba0ca16db\"}"}},"FlowDesigner:FDe4b0d9d860d113902ad73c7cbadfc5dc.$type_facets":{"SimpleMapFacet":"{\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"root\",\"mandatory\":\"false\",\"uiUniqueId\":\"239a95f7-a6b2-491f-a71e-5997cebc9b22\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDe4b0d9d860d113902ad73c7cbadfc5dc\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}</serialized_content>
+        <serialized_content>{"FlowDesigner:FDe4b0d9d860d113902ad73c7cbadfc5dc":{"uf":"String","uf.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"uf\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"ee80d909-2ee6-4b7c-9dd5-0570268cb9b2\"}"},"estado":"String","estado.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"estado\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"d15cd7d2-a801-492e-a728-c2763702977a\"}"},"complemento":"String","complemento.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"complemento\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0a43b412-0840-4263-8ee2-59ee705a812e\"}"},"bairro":"String","bairro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"bairro\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"c1380769-bec6-42b7-b60c-d5edfcf39d32\"}"},"ibge":"String","ibge.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ibge\",\"mandatory\":\"false\",\"order\":\"10\",\"max_length\":\"0\",\"uiUniqueId\":\"3a134677-1e1b-445d-87e5-5d32dae18be4\"}"},"localidade":"String","localidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"localidade\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"b8d8b0be-0a93-4ab0-8eeb-da77df3c3b61\"}"},"logradouro":"String","logradouro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"logradouro\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"d419bba8-a4b9-4fa8-a255-0ccd6c0c5579\"}"},"unidade":"String","unidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"unidade\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"0cd030c7-900b-40b7-be88-0017f7394b1c\"}"},"regiao":"String","regiao.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"regiao\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"32dcd816-e042-4d40-83f6-8b34661e4575\"}"},"error":"String","error.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"error\",\"mandatory\":\"false\",\"order\":\"11\",\"max_length\":\"0\",\"uiUniqueId\":\"9cdd4750-57b1-4f66-81a6-5edceeda1996\"}"},"cep":"String","cep.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"cep\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"b1b084af-d138-47df-96b1-7d3e912ef4bb\"}"}},"FlowDesigner:FDe4b0d9d860d113902ad73c7cbadfc5dc.$type_facets":{"SimpleMapFacet":"{\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"root\",\"mandatory\":\"false\",\"uiUniqueId\":\"eacef316-cf00-4953-a089-e93ca14b06f3\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDe4b0d9d860d113902ad73c7cbadfc5dc\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}</serialized_content>
         <sys_class_name>sys_complex_object</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:12:59</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>e8b0d9d8c3d113908d5ffa0ed40131dc</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -1586,14 +1610,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:52</sys_updated_on>
         <type>complex_object_schema</type>
     </sys_complex_object>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>co_type_name=FDe4b0d9d860d113902ad73c7cbadfc5dc,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=239a95f7-a6b2-491f-a71e-5997cebc9b22</attributes>
+        <attributes>co_type_name=FDe4b0d9d860d113902ad73c7cbadfc5dc,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=eacef316-cf00-4953-a089-e93ca14b06f3</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -1653,14 +1677,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:12:59</sys_created_on>
         <sys_id>68b0d9d8c3d113908d5ffa0ed40131dd</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:52</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1714,10 +1738,10 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:12:58</sys_created_on>
         <sys_id>2cb0d9d8c3d113908d5ffa0ed40131a9</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:52</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=2cb0d9d8c3d113908d5ffa0ed40131a9"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1851,11 +1875,11 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:12:59</sys_created_on>
         <sys_id>6cb0d9d8c3d113908d5ffa0ed40131cd</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:52</sys_updated_on>
         <table>var__m_sys_flow_step_definition_input_07a762fb47222200b4fad7527c9a7129</table>
-        <value>{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].endpoint}}{{action.cep}}/{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].format}}</value>
+        <value>{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].endpoint}}{{action.cep}}.{{step[85fa44c6-acbc-45db-b23d-d336d99590fc].format}}</value>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>capabilities</field>
@@ -2460,14 +2484,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:12:59</sys_created_on>
         <sys_id>68b01dd8c3d113908d5ffa0ed4013100</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:53</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -2487,14 +2511,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <name>FDe8b0d9d877d113904953d7c493d3fcef</name>
         <namespace>FlowDesigner</namespace>
         <scope_name>0beddb34c3091b108d5ffa0ed40131be</scope_name>
-        <serialized_content>{"FlowDesigner:FDe8b0d9d877d113904953d7c493d3fcef":{"estado":"String","estado.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"estado\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"d6d44f4a-b220-4301-8863-4aa9c28c6e4e\"}"},"ddd":"String","ddd.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ddd\",\"mandatory\":\"false\",\"order\":\"12\",\"max_length\":\"0\",\"uiUniqueId\":\"6c0e4b5d-4fc0-4646-b15f-b7d53365bfba\"}"},"erro":"String","erro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"erro\",\"mandatory\":\"false\",\"order\":\"14\",\"max_length\":\"0\",\"uiUniqueId\":\"0e5ce4a9-ec9d-470d-919b-2fb993a0b14f\"}"},"bairro":"String","bairro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"bairro\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"2bc57fe2-4292-48a7-93e1-cd3b459bfde5\"}"},"ibge":"String","ibge.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ibge\",\"mandatory\":\"false\",\"order\":\"10\",\"max_length\":\"0\",\"uiUniqueId\":\"8209b23f-9eed-4847-96ef-4733f0126188\"}"},"localidade":"String","localidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"localidade\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"80d5c9dc-440f-4f9b-96d3-213635e9e369\"}"},"unidade":"String","unidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"unidade\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"c1250a0f-a8ca-4b15-998e-802469ed4726\"}"},"regiao":"String","regiao.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"regiao\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"90d6619f-2963-4c50-aa38-c2e1638a4ecd\"}"},"siafi":"String","siafi.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"siafi\",\"mandatory\":\"false\",\"order\":\"13\",\"max_length\":\"0\",\"uiUniqueId\":\"64734d86-aa58-4a4c-8373-f4910d4b21cb\"}"},"cep":"String","cep.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"cep\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"431d1be1-70f4-4bc2-ad12-efddb5855990\"}"},"uf":"String","uf.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"uf\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"853b248f-a520-479b-976f-26c05f43e560\"}"},"complemento":"String","complemento.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"complemento\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"28513a25-f3dc-4b1b-ba99-4eccc80605d9\"}"},"logradouro":"String","logradouro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"logradouro\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"2ac356ce-be28-45a5-b0f7-860490fd6bfd\"}"},"gia":"String","gia.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"gia\",\"mandatory\":\"false\",\"order\":\"11\",\"max_length\":\"0\",\"uiUniqueId\":\"9303e0d6-7427-4d35-94a4-799ba0ca16db\"}"}},"FlowDesigner:FDe8b0d9d877d113904953d7c493d3fcef.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"e4a75bad-6778-432a-a34c-5c89734e3eb3\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Location\",\"mandatory\":\"false\",\"uiUniqueId\":\"e726e5cc-ddc9-4c24-9caf-f481d3589ef2\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDe8b0d9d877d113904953d7c493d3fcef\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"239a95f7-a6b2-491f-a71e-5997cebc9b22\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}</serialized_content>
+        <serialized_content>{"FlowDesigner:FDe8b0d9d877d113904953d7c493d3fcef":{"uf":"String","uf.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"uf\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"ee80d909-2ee6-4b7c-9dd5-0570268cb9b2\"}"},"estado":"String","estado.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"estado\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"d15cd7d2-a801-492e-a728-c2763702977a\"}"},"complemento":"String","complemento.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"complemento\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0a43b412-0840-4263-8ee2-59ee705a812e\"}"},"bairro":"String","bairro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"bairro\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"c1380769-bec6-42b7-b60c-d5edfcf39d32\"}"},"ibge":"String","ibge.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ibge\",\"mandatory\":\"false\",\"order\":\"10\",\"max_length\":\"0\",\"uiUniqueId\":\"3a134677-1e1b-445d-87e5-5d32dae18be4\"}"},"localidade":"String","localidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"localidade\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"b8d8b0be-0a93-4ab0-8eeb-da77df3c3b61\"}"},"logradouro":"String","logradouro.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"logradouro\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"d419bba8-a4b9-4fa8-a255-0ccd6c0c5579\"}"},"unidade":"String","unidade.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"unidade\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"0cd030c7-900b-40b7-be88-0017f7394b1c\"}"},"regiao":"String","regiao.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"regiao\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"32dcd816-e042-4d40-83f6-8b34661e4575\"}"},"error":"String","error.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"error\",\"mandatory\":\"false\",\"order\":\"11\",\"max_length\":\"0\",\"uiUniqueId\":\"9cdd4750-57b1-4f66-81a6-5edceeda1996\"}"},"cep":"String","cep.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"cep\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"b1b084af-d138-47df-96b1-7d3e912ef4bb\"}"}},"FlowDesigner:FDe8b0d9d877d113904953d7c493d3fcef.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"e4a75bad-6778-432a-a34c-5c89734e3eb3\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Location\",\"mandatory\":\"false\",\"uiUniqueId\":\"c15585b9-7af8-4055-a46b-b00bf0da8b1d\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDe8b0d9d877d113904953d7c493d3fcef\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"eacef316-cf00-4953-a089-e93ca14b06f3\",\"hint\":\"\",\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}</serialized_content>
         <sys_class_name>sys_complex_object</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:12:59</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>ecb0d9d8c3d113908d5ffa0ed40131ef</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -2502,14 +2526,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:53</sys_updated_on>
         <type>complex_object_schema</type>
     </sys_complex_object>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>co_type_name=FDe8b0d9d877d113904953d7c493d3fcef,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,sourceId=e4a75bad-6778-432a-a34c-5c89734e3eb3,sourceType=step,sourceUiUniqueId=239a95f7-a6b2-491f-a71e-5997cebc9b22,uiType=object,uiTypeLabel=Object,uiUniqueId=e726e5cc-ddc9-4c24-9caf-f481d3589ef2</attributes>
+        <attributes>co_type_name=FDe8b0d9d877d113904953d7c493d3fcef,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,sourceId=e4a75bad-6778-432a-a34c-5c89734e3eb3,sourceType=step,sourceUiUniqueId=eacef316-cf00-4953-a089-e93ca14b06f3,uiType=object,uiTypeLabel=Object,uiUniqueId=c15585b9-7af8-4055-a46b-b00bf0da8b1d</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -2571,14 +2595,14 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-17 13:12:59</sys_created_on>
         <sys_id>6cb0d9d8c3d113908d5ffa0ed40131f0</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Product Evaluation">0beddb34c3091b108d5ffa0ed40131be</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:53</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -2604,20 +2628,20 @@ outputs.format = gs.getProperty('x_2336510_produc_0.via_cep_format');&#13;
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
     </sys_hub_action_status_metadata>
-    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=b4b01dd8c3d113908d5ffa0ed4013115^sys_idNOT INf8b01dd8c3d113908d5ffa0ed4013115"/>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=b4b01dd8c3d113908d5ffa0ed4013115^sys_idNOT INd14ccb58c35153908d5ffa0ed401315b"/>
     <sys_hub_status_condition action="INSERT_OR_UPDATE">
         <action_status_metadata_id display_value="Created 2026-12-17 10:12:59">b4b01dd8c3d113908d5ffa0ed4013115</action_status_metadata_id>
-        <condition>{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].__step_status__.code}}!=0</condition>
+        <condition>{{step[e4a75bad-6778-432a-a34c-5c89734e3eb3].root.error}}=true</condition>
         <dont_treat_as_error>true</dont_treat_as_error>
         <label>Invalid zip code</label>
         <order>1</order>
-        <status>{"version":"1.0","serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":"nvalid format for zip codeI"}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"4adfb7bc-9d67-498d-88d0-8d6c3d584fed\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</status>
+        <status>{"version":"1.0","serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":"400"}},"message":{"$cv":{"$c":"java.lang.String","$v":"Invalid format for zip code"}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"4adfb7bc-9d67-498d-88d0-8d6c3d584fed\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</status>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-17 13:12:59</sys_created_on>
-        <sys_id>f8b01dd8c3d113908d5ffa0ed4013115</sys_id>
+        <sys_created_on>2026-12-17 22:12:53</sys_created_on>
+        <sys_id>d14ccb58c35153908d5ffa0ed401315b</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-17 13:12:59</sys_updated_on>
+        <sys_updated_on>2026-12-17 22:12:53</sys_updated_on>
     </sys_hub_status_condition>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>cep</element>
