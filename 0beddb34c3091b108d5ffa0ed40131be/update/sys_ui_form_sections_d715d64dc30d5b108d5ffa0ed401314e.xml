@@ -21,12 +21,26 @@
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>9315d64dc30d5b108d5ffa0ed40131c6</sys_id>
-            <sys_mod_count>0</sys_mod_count>
+            <sys_mod_count>2</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_2336510_produc_0_store" name="x_2336510_produc_0_store" sys_domain="global" view="Default view">d715d64dc30d5b108d5ffa0ed401314e</sys_ui_form>
             <sys_ui_section caption="Coordinates" display_value="Coordinates" name="x_2336510_produc_0_store" sys_domain="global" view="Default view">5715d64dc30d5b108d5ffa0ed401314c</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-07 15:51:39</sys_updated_on>
+            <sys_updated_on>2026-12-17 13:36:19</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-17 13:07:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c68fc918c3d113908d5ffa0ed40131d5</sys_id>
+            <sys_mod_count>4</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2336510_produc_0_store" name="x_2336510_produc_0_store" sys_domain="global" view="Default view">d715d64dc30d5b108d5ffa0ed401314e</sys_ui_form>
+            <sys_ui_section caption="ViaCEP Integration" display_value="ViaCEP Integration" name="x_2336510_produc_0_store" sys_domain="global" view="Default view">3d8fc918c3d113908d5ffa0ed4013165</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-17 13:36:19</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_2336510_produc_0_store</name>
